@@ -43,18 +43,18 @@
      background-color: #ffffff;
      color: #111;
      border: 1px solid #f1f5f9;
-     padding: 40px;
-     border-radius: 16px;
+     padding: 50px;
+     border-radius: 22px;
      box-shadow: 0 12px 28px rgba(17, 24, 39, 0.15);
-     width: 400px;
-     max-width: 90%;
+     width: 480px;
+     max-width: 98%;
  }
 
  .login-container h2 {
      text-align: center;
-     margin-bottom: 20px;
+     margin-bottom: 32px;
      color: #333;
-     font-size: 1.8em;
+     font-size: 2.2em;
  }
 
  .form-group {
@@ -63,15 +63,15 @@
 
  .form-group label {
      display: block;
-     margin-bottom: 5px;
+     margin-bottom: 6px;
      font-size: 1em;
      color: #333;
  }
 
  .form-group input {
      width: 100%;
-     padding: 18px;
-     font-size: 1em;
+     padding: 24px;
+     font-size: 1.18em;
      border: 0.5px solid #ccc;
      transition: box-shadow 0.3s ease;
  }
@@ -81,19 +81,19 @@
  }
 
  .input-with-icon input {
-     padding-left: 40px;
+     padding-left: 52px;
  }
 
  .input-with-icon .input-icon.left {
      position: absolute;
-     left: 14px;
-     transform: translateY(70%);
+     left: 18px;
+     transform: translateY(90%);
      pointer-events: none;
  }
 
  .input-with-icon .input-icon.left i {
      color: var(--bg-grad-start);
-     font-size: 18px;
+     font-size: 22px;
  }
 
  .form-group input:focus {
@@ -108,6 +108,7 @@
      justify-content: space-between;
      align-items: center;
      margin-top: 8px;
+     font-size: 1.08em;
  }
 
 
@@ -115,7 +116,7 @@
      display: flex;
      align-items: center;
      gap: 5px;
-     font-size: 0.9em;
+     font-size: 1.05em;
      color: #444;
  }
 
@@ -131,18 +132,19 @@
      flex-direction: column;
      align-items: center;
      /* text-align: center; */
-     gap: 6px;
+     gap: 12px;
      width: 100%;
+     font-size: 1.08em;
  }
 
  .forgot-password {
      margin-top: 8px;
-     font-size: 0.9em;
+     font-size: 1.08em;
      color: #333;
  }
 
  .forgot-password a {
-     font-size: 1em;
+     font-size: 1.08em;
      color: #0078D4;
      text-decoration: none;
  }
@@ -154,12 +156,12 @@
 
  button {
      width: 100%;
-     padding: 16px;
+     padding: 22px;
      background-color: #0078D4;
      color: #ffffff;
      border: none;
      font-weight: bold;
-     font-size: 1em;
+     font-size: 1.18em;
      cursor: pointer;
      background-image: linear-gradient(90deg, #06b6d4, #7c3aed);
      box-shadow: 0 8px 20px rgba(124, 58, 237, 0.25);
@@ -181,3 +183,71 @@
          0 0 0 3px rgba(147, 197, 253, 0.65),
          0 8px 20px rgba(124, 58, 237, 0.25);
  }
+
+ /* Responsive styles */
+ @media (max-width: 600px) {
+    body {
+        padding: 8px;
+    }
+    .login-container {
+        padding: 32px 10px;
+        width: 100%;
+        max-width: 100%;
+        border-radius: 14px;
+    }
+    .login-container h2 {
+        font-size: 1.5em;
+        margin-bottom: 20px;
+    }
+    .form-group input {
+        padding: 16px;
+        font-size: 1.05em;
+    }
+    .input-with-icon input {
+        padding-left: 38px;
+    }
+    .input-with-icon .input-icon.left {
+        left: 10px;
+        font-size: 16px;
+    }
+    .input-with-icon .input-icon.left i {
+        font-size: 16px;
+    }
+    button {
+        padding: 14px;
+        font-size: 1.05em;
+    }
+    .footer {
+        gap: 4px;
+        font-size: 1em;
+    }
+    .forgot-password,
+    .forgot-password a {
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 400px) {
+    .login-container {
+        padding: 10px 2px;
+        border-radius: 7px;
+    }
+    .form-group input {
+        padding: 10px;
+        font-size: 0.98em;
+    }
+    .input-with-icon input {
+        padding-left: 30px;
+    }
+    .input-with-icon .input-icon.left {
+        left: 6px;
+        font-size: 13px;
+    }
+    .input-with-icon .input-icon.left i {
+        font-size: 13px;
+    }
+    button {
+        padding: 10px;
+        font-size: 0.98em;
+    }
+}
